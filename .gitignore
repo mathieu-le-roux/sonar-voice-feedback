@@ -1,0 +1,7 @@
+.venv/
+voices/
+.env
+*.onnx
+__pycache__/
+out/smoke.json
+out/s2.json

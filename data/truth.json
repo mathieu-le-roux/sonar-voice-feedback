@@ -1,0 +1,650 @@
+[
+ {
+  "id": "clip01",
+  "theme": "onboarding",
+  "sentiment": "negative",
+  "severity": 3,
+  "feature_request": false,
+  "key_quote": "I got lost on the second screen",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 5.11,
+    "text": "Thanks for jumping on. What was your first reaction to the app today?"
+   },
+   {
+    "speaker": "B",
+    "start": 5.56,
+    "end": 12.69,
+    "text": "Honestly I got lost on the second screen. I did not understand whether I had to pick a diet before seeing any recipes, and the skip button is tiny."
+   },
+   {
+    "speaker": "A",
+    "start": 13.14,
+    "end": 17.1,
+    "text": "Interesting. Can you tell me a bit more about that?"
+   },
+   {
+    "speaker": "B",
+    "start": 17.55,
+    "end": 19.52,
+    "text": "I almost deleted it before finishing setup."
+   }
+  ],
+  "duration": 19.97
+ },
+ {
+  "id": "clip02",
+  "theme": "onboarding",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "key_quote": "I had a plan in under two minutes",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 5.14,
+    "text": "Thanks for jumping on. What was your first reaction to the app today?"
+   },
+   {
+    "speaker": "B",
+    "start": 5.59,
+    "end": 12.36,
+    "text": "Setup was quick. The three questions about allergies and time per meal felt natural, and I had a plan in under two minutes."
+   }
+  ],
+  "duration": 12.81
+ },
+ {
+  "id": "clip03",
+  "theme": "onboarding",
+  "sentiment": "mixed",
+  "severity": 2,
+  "feature_request": true,
+  "key_quote": "I wish I could import my household from a previous app",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 5.1,
+    "text": "Thanks for jumping on. What was your first reaction to the app today?"
+   },
+   {
+    "speaker": "B",
+    "start": 5.55,
+    "end": 11.06,
+    "text": "I liked the allergy questions, but I wish I could import my household from a previous app instead of typing everyone in again."
+   },
+   {
+    "speaker": "A",
+    "start": 11.51,
+    "end": 15.39,
+    "text": "Interesting. Can you tell me a bit more about that?"
+   },
+   {
+    "speaker": "B",
+    "start": 15.84,
+    "end": 17.86,
+    "text": "That would save me ten minutes with five people."
+   }
+  ],
+  "duration": 18.31
+ },
+ {
+  "id": "clip04",
+  "theme": "pricing",
+  "sentiment": "negative",
+  "severity": 4,
+  "feature_request": false,
+  "key_quote": "Twelve euros a month is too much",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.75,
+    "text": "What do you think about the subscription?"
+   },
+   {
+    "speaker": "B",
+    "start": 3.2,
+    "end": 9.08,
+    "text": "Twelve euros a month is too much for something I use on Sundays. I would pay half, or pay per season."
+   },
+   {
+    "speaker": "A",
+    "start": 9.53,
+    "end": 13.35,
+    "text": "Interesting. Can you tell me a bit more about that?"
+   },
+   {
+    "speaker": "B",
+    "start": 13.8,
+    "end": 16.54,
+    "text": "If it does not change I will cancel after the trial."
+   }
+  ],
+  "duration": 16.99
+ },
+ {
+  "id": "clip05",
+  "theme": "pricing",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": true,
+  "key_quote": "I would just like a family plan",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.71,
+    "text": "What do you think about the subscription?"
+   },
+   {
+    "speaker": "B",
+    "start": 3.16,
+    "end": 8.5,
+    "text": "The price is fine for me. I would just like a family plan, since my partner uses it too and we pay twice."
+   }
+  ],
+  "duration": 8.95
+ },
+ {
+  "id": "clip06",
+  "theme": "pricing",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "key_quote": "It paid for itself in the first month",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.76,
+    "text": "What do you think about the subscription?"
+   },
+   {
+    "speaker": "B",
+    "start": 3.21,
+    "end": 8.09,
+    "text": "It paid for itself in the first month because we stopped throwing food away. Easy decision."
+   }
+  ],
+  "duration": 8.54
+ },
+ {
+  "id": "clip07",
+  "theme": "performance",
+  "sentiment": "negative",
+  "severity": 5,
+  "feature_request": false,
+  "key_quote": "The app freezes every time I open the weekly plan",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.83,
+    "text": "Did anything feel slow or broken?"
+   },
+   {
+    "speaker": "B",
+    "start": 3.28,
+    "end": 8.46,
+    "text": "The app freezes every time I open the weekly plan on my phone. I have had to force quit three times this week."
+   },
+   {
+    "speaker": "A",
+    "start": 8.91,
+    "end": 12.85,
+    "text": "Interesting. Can you tell me a bit more about that?"
+   },
+   {
+    "speaker": "B",
+    "start": 13.3,
+    "end": 15.17,
+    "text": "It is the main reason I am frustrated."
+   }
+  ],
+  "duration": 15.62
+ },
+ {
+  "id": "clip08",
+  "theme": "performance",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": false,
+  "key_quote": "Loading is a bit slow on the first launch",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.74,
+    "text": "Did anything feel slow or broken?"
+   },
+   {
+    "speaker": "B",
+    "start": 3.19,
+    "end": 8.82,
+    "text": "Loading is a bit slow on the first launch, maybe two or three seconds, but after that it is fine."
+   }
+  ],
+  "duration": 9.27
+ },
+ {
+  "id": "clip09",
+  "theme": "performance",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "key_quote": "Switching between days is instant",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.82,
+    "text": "Did anything feel slow or broken?"
+   },
+   {
+    "speaker": "B",
+    "start": 3.27,
+    "end": 7.51,
+    "text": "No, it has been smooth. Switching between days is instant, which I did not expect."
+   }
+  ],
+  "duration": 7.96
+ },
+ {
+  "id": "clip10",
+  "theme": "recipes_content",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "key_quote": "the thirty minute filter is exactly what I need",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.44,
+    "text": "How do you find the recipes?"
+   },
+   {
+    "speaker": "B",
+    "start": 2.89,
+    "end": 8.46,
+    "text": "I love them. They are realistic for a weeknight, and the thirty minute filter is exactly what I need."
+   }
+  ],
+  "duration": 8.91
+ },
+ {
+  "id": "clip11",
+  "theme": "recipes_content",
+  "sentiment": "negative",
+  "severity": 3,
+  "feature_request": true,
+  "key_quote": "I would like more vegetarian and more regional dishes",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.48,
+    "text": "How do you find the recipes?"
+   },
+   {
+    "speaker": "B",
+    "start": 2.93,
+    "end": 9.09,
+    "text": "They are all very similar. Chicken, rice, vegetables again. I would like more vegetarian and more regional dishes."
+   },
+   {
+    "speaker": "A",
+    "start": 9.54,
+    "end": 13.47,
+    "text": "Interesting. Can you tell me a bit more about that?"
+   },
+   {
+    "speaker": "B",
+    "start": 13.92,
+    "end": 15.96,
+    "text": "Right now I get bored after two weeks."
+   }
+  ],
+  "duration": 16.41
+ },
+ {
+  "id": "clip12",
+  "theme": "recipes_content",
+  "sentiment": "mixed",
+  "severity": 2,
+  "feature_request": false,
+  "key_quote": "a few have quantities that look wrong",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.47,
+    "text": "How do you find the recipes?"
+   },
+   {
+    "speaker": "B",
+    "start": 2.92,
+    "end": 8.88,
+    "text": "Some are great, but a few have quantities that look wrong. One asked for a kilo of butter for four people."
+   }
+  ],
+  "duration": 9.33
+ },
+ {
+  "id": "clip13",
+  "theme": "shopping_list",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "key_quote": "It merges the ingredients across recipes",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.43,
+    "text": "Tell me about the shopping list."
+   },
+   {
+    "speaker": "B",
+    "start": 2.88,
+    "end": 8.19,
+    "text": "That is my favourite part. It merges the ingredients across recipes so I do not buy two jars of the same thing."
+   }
+  ],
+  "duration": 8.64
+ },
+ {
+  "id": "clip14",
+  "theme": "shopping_list",
+  "sentiment": "negative",
+  "severity": 3,
+  "feature_request": true,
+  "key_quote": "I cannot reorder the list by supermarket aisle",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.4,
+    "text": "Tell me about the shopping list."
+   },
+   {
+    "speaker": "B",
+    "start": 2.85,
+    "end": 8.83,
+    "text": "I cannot reorder the list by supermarket aisle. I walk back and forth in the shop and it drives me crazy."
+   },
+   {
+    "speaker": "A",
+    "start": 9.28,
+    "end": 13.22,
+    "text": "Interesting. Can you tell me a bit more about that?"
+   },
+   {
+    "speaker": "B",
+    "start": 13.67,
+    "end": 15.79,
+    "text": "Even a simple drag and drop would help."
+   }
+  ],
+  "duration": 16.24
+ },
+ {
+  "id": "clip15",
+  "theme": "shopping_list",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": true,
+  "key_quote": "I would like to share it with my flatmate",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.45,
+    "text": "Tell me about the shopping list."
+   },
+   {
+    "speaker": "B",
+    "start": 2.9,
+    "end": 6.74,
+    "text": "It works. I would like to share it with my flatmate so we can both tick items off."
+   }
+  ],
+  "duration": 7.19
+ },
+ {
+  "id": "clip16",
+  "theme": "notifications",
+  "sentiment": "negative",
+  "severity": 3,
+  "feature_request": false,
+  "key_quote": "There are too many notifications",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.1,
+    "text": "How about the reminders?"
+   },
+   {
+    "speaker": "B",
+    "start": 2.55,
+    "end": 9.24,
+    "text": "There are too many notifications. I get one at nine, one at noon, and another at six, and I turned them all off."
+   }
+  ],
+  "duration": 9.69
+ },
+ {
+  "id": "clip17",
+  "theme": "notifications",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "key_quote": "The evening reminder to defrost things is clever",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.08,
+    "text": "How about the reminders?"
+   },
+   {
+    "speaker": "B",
+    "start": 2.53,
+    "end": 6.78,
+    "text": "The evening reminder to defrost things is clever. I would have forgotten the fish twice already."
+   }
+  ],
+  "duration": 7.23
+ },
+ {
+  "id": "clip18",
+  "theme": "notifications",
+  "sentiment": "mixed",
+  "severity": 2,
+  "feature_request": true,
+  "key_quote": "I cannot choose which days",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.09,
+    "text": "How about the reminders?"
+   },
+   {
+    "speaker": "B",
+    "start": 2.54,
+    "end": 9.39,
+    "text": "The timing is helpful but I cannot choose which days. On Fridays we eat out, so those reminders are useless."
+   }
+  ],
+  "duration": 9.84
+ },
+ {
+  "id": "clip19",
+  "theme": "integrations",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": true,
+  "key_quote": "I expected to send the list there directly",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 3.05,
+    "text": "Is there something you expected it to connect to?"
+   },
+   {
+    "speaker": "B",
+    "start": 3.5,
+    "end": 9.08,
+    "text": "I use a grocery delivery service, and I expected to send the list there directly. For now I copy it by hand."
+   }
+  ],
+  "duration": 9.53
+ },
+ {
+  "id": "clip20",
+  "theme": "integrations",
+  "sentiment": "negative",
+  "severity": 4,
+  "feature_request": true,
+  "key_quote": "It does not sync with my calendar at all",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.95,
+    "text": "Is there something you expected it to connect to?"
+   },
+   {
+    "speaker": "B",
+    "start": 3.4,
+    "end": 9.51,
+    "text": "It does not sync with my calendar at all. Meals disappear from my week view, so I miss that I planned something."
+   },
+   {
+    "speaker": "A",
+    "start": 9.96,
+    "end": 13.95,
+    "text": "Interesting. Can you tell me a bit more about that?"
+   },
+   {
+    "speaker": "B",
+    "start": 14.4,
+    "end": 16.81,
+    "text": "I use my calendar as the source of truth."
+   }
+  ],
+  "duration": 17.26
+ },
+ {
+  "id": "clip21",
+  "theme": "integrations",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "key_quote": "I just ask what is for dinner",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 3.04,
+    "text": "Is there something you expected it to connect to?"
+   },
+   {
+    "speaker": "B",
+    "start": 3.49,
+    "end": 8.41,
+    "text": "The smart speaker integration surprised me. I just ask what is for dinner while my hands are covered in flour."
+   }
+  ],
+  "duration": 8.86
+ },
+ {
+  "id": "clip22",
+  "theme": "accessibility",
+  "sentiment": "negative",
+  "severity": 4,
+  "feature_request": true,
+  "key_quote": "The text is small and low contrast in the recipe steps",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.17,
+    "text": "Was anything hard to use?"
+   },
+   {
+    "speaker": "B",
+    "start": 2.62,
+    "end": 8.83,
+    "text": "The text is small and low contrast in the recipe steps. In the kitchen, at arm's length, I cannot read it."
+   },
+   {
+    "speaker": "A",
+    "start": 9.28,
+    "end": 13.18,
+    "text": "Interesting. Can you tell me a bit more about that?"
+   },
+   {
+    "speaker": "B",
+    "start": 13.63,
+    "end": 16.03,
+    "text": "A bigger font option would fix most of it."
+   }
+  ],
+  "duration": 16.48
+ },
+ {
+  "id": "clip23",
+  "theme": "accessibility",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "key_quote": "Voice reading of the steps is great for me",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.18,
+    "text": "Was anything hard to use?"
+   },
+   {
+    "speaker": "B",
+    "start": 2.63,
+    "end": 7.59,
+    "text": "Voice reading of the steps is great for me, since I have poor eyesight. It reads clearly and waits for me."
+   }
+  ],
+  "duration": 8.04
+ },
+ {
+  "id": "clip24",
+  "theme": "accessibility",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": true,
+  "key_quote": "a hands free mode where I can say next step",
+  "turns": [
+   {
+    "speaker": "A",
+    "start": 0.0,
+    "end": 2.16,
+    "text": "Was anything hard to use?"
+   },
+   {
+    "speaker": "B",
+    "start": 2.61,
+    "end": 8.3,
+    "text": "It is usable, but I would love a hands free mode where I can say next step without touching the screen."
+   }
+  ],
+  "duration": 8.75
+ }
+]

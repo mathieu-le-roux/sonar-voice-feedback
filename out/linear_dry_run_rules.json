@@ -1,0 +1,101 @@
+[
+ {
+  "query": "mutation($i:IssueCreateInput!){issueCreate(input:$i){success}}",
+  "variables": {
+   "i": {
+    "teamId": "TEAM_ID",
+    "title": "[onboarding] Honestly, I got lost on the second screen",
+    "description": "Quote: \"Honestly, I got lost on the second screen\"\nSentiment: negative\nSeverity: 3",
+    "priority": 3
+   }
+  }
+ },
+ {
+  "query": "mutation($i:IssueCreateInput!){issueCreate(input:$i){success}}",
+  "variables": {
+   "i": {
+    "teamId": "TEAM_ID",
+    "title": "[pricing] 12 euros a month is too much for something I use on Sundays",
+    "description": "Quote: \"12 euros a month is too much for something I use on Sundays\"\nSentiment: negative\nSeverity: 3",
+    "priority": 3
+   }
+  }
+ },
+ {
+  "query": "mutation($i:IssueCreateInput!){issueCreate(input:$i){success}}",
+  "variables": {
+   "i": {
+    "teamId": "TEAM_ID",
+    "title": "[performance] The app freezes every time I open the weekly plan on my phone",
+    "description": "Quote: \"The app freezes every time I open the weekly plan on my phone\"\nSentiment: negative\nSeverity: 3",
+    "priority": 3
+   }
+  }
+ },
+ {
+  "query": "mutation($i:IssueCreateInput!){issueCreate(input:$i){success}}",
+  "variables": {
+   "i": {
+    "teamId": "TEAM_ID",
+    "title": "[recipes_content] They are all very similar",
+    "description": "Quote: \"They are all very similar\"\nSentiment: negative\nSeverity: 3",
+    "priority": 3
+   }
+  }
+ },
+ {
+  "query": "mutation($i:IssueCreateInput!){issueCreate(input:$i){success}}",
+  "variables": {
+   "i": {
+    "teamId": "TEAM_ID",
+    "title": "[shopping_list] I cannot reorder the list by supermarket aisle, I walk back and forth in the sho",
+    "description": "Quote: \"I cannot reorder the list by supermarket aisle, I walk back and forth in the shop and it drives me crazy\"\nSentiment: negative\nSeverity: 3",
+    "priority": 3
+   }
+  }
+ },
+ {
+  "query": "mutation($i:IssueCreateInput!){issueCreate(input:$i){success}}",
+  "variables": {
+   "i": {
+    "teamId": "TEAM_ID",
+    "title": "[notifications] There are too many notifications, I get one at nine, one at noon, and another at",
+    "description": "Quote: \"There are too many notifications, I get one at nine, one at noon, and another at six, and I turned them all off\"\nSentiment: negative\nSeverity: 3",
+    "priority": 3
+   }
+  }
+ },
+ {
+  "query": "mutation($i:IssueCreateInput!){issueCreate(input:$i){success}}",
+  "variables": {
+   "i": {
+    "teamId": "TEAM_ID",
+    "title": "[notifications] The timing is helpful, but I cannot choose which days, on, on Fridays we eat out",
+    "description": "Quote: \"The timing is helpful, but I cannot choose which days, on, on Fridays we eat out, so those reminders are useless\"\nSentiment: negative\nSeverity: 3",
+    "priority": 3
+   }
+  }
+ },
+ {
+  "query": "mutation($i:IssueCreateInput!){issueCreate(input:$i){success}}",
+  "variables": {
+   "i": {
+    "teamId": "TEAM_ID",
+    "title": "[integrations] does not sink with my calendar at all",
+    "description": "Quote: \"does not sink with my calendar at all\"\nSentiment: negative\nSeverity: 3",
+    "priority": 3
+   }
+  }
+ },
+ {
+  "query": "mutation($i:IssueCreateInput!){issueCreate(input:$i){success}}",
+  "variables": {
+   "i": {
+    "teamId": "TEAM_ID",
+    "title": "[accessibility] The text is small and low contrast in the recipe steps",
+    "description": "Quote: \"The text is small and low contrast in the recipe steps\"\nSentiment: negative\nSeverity: 3",
+    "priority": 3
+   }
+  }
+ }
+]

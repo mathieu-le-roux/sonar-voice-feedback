@@ -1,0 +1,10 @@
+clips: mean 24.000  min 24.000  max 24.000
+theme_acc: mean 0.750  min 0.708  max 0.792
+sentiment_acc: mean 0.792  min 0.750  max 0.833
+feature_request_acc: mean 0.847  min 0.833  max 0.875
+severity_mae: mean 0.347  min 0.292  max 0.375
+quote_grounded_rate: mean 0.972  min 0.958  max 1.000
+flagged_for_review: mean 0.000  min 0.000  max 0.000
+errors: mean 0.667  min 0.000  max 1.000
+wer_mean: mean 0.058  min 0.043  max 0.071
+diarization_error_mean: mean 0.115  min 0.114  max 0.116

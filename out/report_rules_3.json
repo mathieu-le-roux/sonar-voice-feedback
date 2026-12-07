@@ -1,0 +1,12 @@
+{
+ "clips": 24,
+ "theme_acc": 0.7916666666666666,
+ "sentiment_acc": 0.7916666666666666,
+ "feature_request_acc": 0.875,
+ "severity_mae": 0.375,
+ "quote_grounded_rate": 1.0,
+ "flagged_for_review": 0,
+ "errors": 0,
+ "wer_mean": 0.07070452850435349,
+ "diarization_error_mean": 0.11421888428197023
+}

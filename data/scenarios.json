@@ -1,0 +1,498 @@
+[
+ {
+  "theme": "onboarding",
+  "sentiment": "negative",
+  "severity": 3,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "Thanks for jumping on. What was your first reaction to the app today?"
+   ],
+   [
+    "B",
+    "Honestly I got lost on the second screen. I did not understand whether I had to pick a diet before seeing any recipes, and the skip button is tiny."
+   ],
+   [
+    "A",
+    "Interesting. Can you tell me a bit more about that?"
+   ],
+   [
+    "B",
+    "I almost deleted it before finishing setup."
+   ]
+  ],
+  "key_quote": "I got lost on the second screen",
+  "id": "clip01"
+ },
+ {
+  "theme": "onboarding",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "Thanks for jumping on. What was your first reaction to the app today?"
+   ],
+   [
+    "B",
+    "Setup was quick. The three questions about allergies and time per meal felt natural, and I had a plan in under two minutes."
+   ]
+  ],
+  "key_quote": "I had a plan in under two minutes",
+  "id": "clip02"
+ },
+ {
+  "theme": "onboarding",
+  "sentiment": "mixed",
+  "severity": 2,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "Thanks for jumping on. What was your first reaction to the app today?"
+   ],
+   [
+    "B",
+    "I liked the allergy questions, but I wish I could import my household from a previous app instead of typing everyone in again."
+   ],
+   [
+    "A",
+    "Interesting. Can you tell me a bit more about that?"
+   ],
+   [
+    "B",
+    "That would save me ten minutes with five people."
+   ]
+  ],
+  "key_quote": "I wish I could import my household from a previous app",
+  "id": "clip03"
+ },
+ {
+  "theme": "pricing",
+  "sentiment": "negative",
+  "severity": 4,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "What do you think about the subscription?"
+   ],
+   [
+    "B",
+    "Twelve euros a month is too much for something I use on Sundays. I would pay half, or pay per season."
+   ],
+   [
+    "A",
+    "Interesting. Can you tell me a bit more about that?"
+   ],
+   [
+    "B",
+    "If it does not change I will cancel after the trial."
+   ]
+  ],
+  "key_quote": "Twelve euros a month is too much",
+  "id": "clip04"
+ },
+ {
+  "theme": "pricing",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "What do you think about the subscription?"
+   ],
+   [
+    "B",
+    "The price is fine for me. I would just like a family plan, since my partner uses it too and we pay twice."
+   ]
+  ],
+  "key_quote": "I would just like a family plan",
+  "id": "clip05"
+ },
+ {
+  "theme": "pricing",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "What do you think about the subscription?"
+   ],
+   [
+    "B",
+    "It paid for itself in the first month because we stopped throwing food away. Easy decision."
+   ]
+  ],
+  "key_quote": "It paid for itself in the first month",
+  "id": "clip06"
+ },
+ {
+  "theme": "performance",
+  "sentiment": "negative",
+  "severity": 5,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "Did anything feel slow or broken?"
+   ],
+   [
+    "B",
+    "The app freezes every time I open the weekly plan on my phone. I have had to force quit three times this week."
+   ],
+   [
+    "A",
+    "Interesting. Can you tell me a bit more about that?"
+   ],
+   [
+    "B",
+    "It is the main reason I am frustrated."
+   ]
+  ],
+  "key_quote": "The app freezes every time I open the weekly plan",
+  "id": "clip07"
+ },
+ {
+  "theme": "performance",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "Did anything feel slow or broken?"
+   ],
+   [
+    "B",
+    "Loading is a bit slow on the first launch, maybe two or three seconds, but after that it is fine."
+   ]
+  ],
+  "key_quote": "Loading is a bit slow on the first launch",
+  "id": "clip08"
+ },
+ {
+  "theme": "performance",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "Did anything feel slow or broken?"
+   ],
+   [
+    "B",
+    "No, it has been smooth. Switching between days is instant, which I did not expect."
+   ]
+  ],
+  "key_quote": "Switching between days is instant",
+  "id": "clip09"
+ },
+ {
+  "theme": "recipes_content",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "How do you find the recipes?"
+   ],
+   [
+    "B",
+    "I love them. They are realistic for a weeknight, and the thirty minute filter is exactly what I need."
+   ]
+  ],
+  "key_quote": "the thirty minute filter is exactly what I need",
+  "id": "clip10"
+ },
+ {
+  "theme": "recipes_content",
+  "sentiment": "negative",
+  "severity": 3,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "How do you find the recipes?"
+   ],
+   [
+    "B",
+    "They are all very similar. Chicken, rice, vegetables again. I would like more vegetarian and more regional dishes."
+   ],
+   [
+    "A",
+    "Interesting. Can you tell me a bit more about that?"
+   ],
+   [
+    "B",
+    "Right now I get bored after two weeks."
+   ]
+  ],
+  "key_quote": "I would like more vegetarian and more regional dishes",
+  "id": "clip11"
+ },
+ {
+  "theme": "recipes_content",
+  "sentiment": "mixed",
+  "severity": 2,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "How do you find the recipes?"
+   ],
+   [
+    "B",
+    "Some are great, but a few have quantities that look wrong. One asked for a kilo of butter for four people."
+   ]
+  ],
+  "key_quote": "a few have quantities that look wrong",
+  "id": "clip12"
+ },
+ {
+  "theme": "shopping_list",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "Tell me about the shopping list."
+   ],
+   [
+    "B",
+    "That is my favourite part. It merges the ingredients across recipes so I do not buy two jars of the same thing."
+   ]
+  ],
+  "key_quote": "It merges the ingredients across recipes",
+  "id": "clip13"
+ },
+ {
+  "theme": "shopping_list",
+  "sentiment": "negative",
+  "severity": 3,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "Tell me about the shopping list."
+   ],
+   [
+    "B",
+    "I cannot reorder the list by supermarket aisle. I walk back and forth in the shop and it drives me crazy."
+   ],
+   [
+    "A",
+    "Interesting. Can you tell me a bit more about that?"
+   ],
+   [
+    "B",
+    "Even a simple drag and drop would help."
+   ]
+  ],
+  "key_quote": "I cannot reorder the list by supermarket aisle",
+  "id": "clip14"
+ },
+ {
+  "theme": "shopping_list",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "Tell me about the shopping list."
+   ],
+   [
+    "B",
+    "It works. I would like to share it with my flatmate so we can both tick items off."
+   ]
+  ],
+  "key_quote": "I would like to share it with my flatmate",
+  "id": "clip15"
+ },
+ {
+  "theme": "notifications",
+  "sentiment": "negative",
+  "severity": 3,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "How about the reminders?"
+   ],
+   [
+    "B",
+    "There are too many notifications. I get one at nine, one at noon, and another at six, and I turned them all off."
+   ]
+  ],
+  "key_quote": "There are too many notifications",
+  "id": "clip16"
+ },
+ {
+  "theme": "notifications",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "How about the reminders?"
+   ],
+   [
+    "B",
+    "The evening reminder to defrost things is clever. I would have forgotten the fish twice already."
+   ]
+  ],
+  "key_quote": "The evening reminder to defrost things is clever",
+  "id": "clip17"
+ },
+ {
+  "theme": "notifications",
+  "sentiment": "mixed",
+  "severity": 2,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "How about the reminders?"
+   ],
+   [
+    "B",
+    "The timing is helpful but I cannot choose which days. On Fridays we eat out, so those reminders are useless."
+   ]
+  ],
+  "key_quote": "I cannot choose which days",
+  "id": "clip18"
+ },
+ {
+  "theme": "integrations",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "Is there something you expected it to connect to?"
+   ],
+   [
+    "B",
+    "I use a grocery delivery service, and I expected to send the list there directly. For now I copy it by hand."
+   ]
+  ],
+  "key_quote": "I expected to send the list there directly",
+  "id": "clip19"
+ },
+ {
+  "theme": "integrations",
+  "sentiment": "negative",
+  "severity": 4,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "Is there something you expected it to connect to?"
+   ],
+   [
+    "B",
+    "It does not sync with my calendar at all. Meals disappear from my week view, so I miss that I planned something."
+   ],
+   [
+    "A",
+    "Interesting. Can you tell me a bit more about that?"
+   ],
+   [
+    "B",
+    "I use my calendar as the source of truth."
+   ]
+  ],
+  "key_quote": "It does not sync with my calendar at all",
+  "id": "clip20"
+ },
+ {
+  "theme": "integrations",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "Is there something you expected it to connect to?"
+   ],
+   [
+    "B",
+    "The smart speaker integration surprised me. I just ask what is for dinner while my hands are covered in flour."
+   ]
+  ],
+  "key_quote": "I just ask what is for dinner",
+  "id": "clip21"
+ },
+ {
+  "theme": "accessibility",
+  "sentiment": "negative",
+  "severity": 4,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "Was anything hard to use?"
+   ],
+   [
+    "B",
+    "The text is small and low contrast in the recipe steps. In the kitchen, at arm's length, I cannot read it."
+   ],
+   [
+    "A",
+    "Interesting. Can you tell me a bit more about that?"
+   ],
+   [
+    "B",
+    "A bigger font option would fix most of it."
+   ]
+  ],
+  "key_quote": "The text is small and low contrast in the recipe steps",
+  "id": "clip22"
+ },
+ {
+  "theme": "accessibility",
+  "sentiment": "positive",
+  "severity": 1,
+  "feature_request": false,
+  "turns": [
+   [
+    "A",
+    "Was anything hard to use?"
+   ],
+   [
+    "B",
+    "Voice reading of the steps is great for me, since I have poor eyesight. It reads clearly and waits for me."
+   ]
+  ],
+  "key_quote": "Voice reading of the steps is great for me",
+  "id": "clip23"
+ },
+ {
+  "theme": "accessibility",
+  "sentiment": "neutral",
+  "severity": 2,
+  "feature_request": true,
+  "turns": [
+   [
+    "A",
+    "Was anything hard to use?"
+   ],
+   [
+    "B",
+    "It is usable, but I would love a hands free mode where I can say next step without touching the screen."
+   ]
+  ],
+  "key_quote": "a hands free mode where I can say next step",
+  "id": "clip24"
+ }
+]
