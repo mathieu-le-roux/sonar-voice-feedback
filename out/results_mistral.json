@@ -1,0 +1,1290 @@
+[
+ {
+  "clip": "clip01",
+  "turns": [
+   {
+    "speaker": "S0",
+    "start": 0.2,
+    "end": 1.7,
+    "text": "Thanks for jumping on.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.26,
+    "end": 4.8,
+    "text": "What was your first reaction to the app today?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 5.56,
+    "end": 12.68,
+    "text": "Honestly, I got lost on the second screen. I did not understand whether I had to pick a diet before seeing any recipes and the skip skip button is tiny.",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 13.36,
+    "end": 14.24,
+    "text": "Interesting.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 14.76,
+    "end": 16.8,
+    "text": "Can you tell me a bit more about that?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 17.54,
+    "end": 19.52,
+    "text": "I almost deleted it before finishing setup.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.21,
+    "pause_count": 1,
+    "mean_pause_s": 0.36,
+    "pitch_std_hz": 33.0,
+    "hedge_words": 1
+   },
+   {
+    "words_per_sec": 3.54,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 35.5,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "onboarding",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": false,
+   "quote": "I got lost on the second screen. I did not understand whether I had to pick a diet before seeing any recipes and the skip skip button is tiny.",
+   "summary": "User struggled with onboarding flow, unclear diet selection requirement, and tiny skip button.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip02",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.2,
+    "end": 1.76,
+    "text": "Thanks for jumping on.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 2.3,
+    "end": 4.84,
+    "text": "What was your first reaction to the app today?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 5.58,
+    "end": 10.02,
+    "text": "Setup was quick, the three questions about allergies and time per meal felt natural,",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 10.42,
+    "end": 12.26,
+    "text": "and I had a plan in under two minutes.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.15,
+    "pause_count": 1,
+    "mean_pause_s": 0.38,
+    "pitch_std_hz": 51.5,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 4.89,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 47.7,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "onboarding",
+   "sentiment": "positive",
+   "severity": 1,
+   "feature_request": false,
+   "quote": "Setup was quick, the three questions about allergies and time per meal felt natural, and I had a plan in under two minutes.",
+   "summary": "User found onboarding fast and intuitive, generating a meal plan in under two minutes.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip03",
+  "turns": [
+   {
+    "speaker": "S0",
+    "start": 0.22,
+    "end": 1.72,
+    "text": "Thanks for jumping on.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.26,
+    "end": 4.8,
+    "text": "What was your first reaction to the app today?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 5.54,
+    "end": 11.06,
+    "text": "I like the allergy questions, but I wish I could import my household from a previous app instead of typing everyone in again.",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 11.72,
+    "end": 12.62,
+    "text": "Interesting.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 13.12,
+    "end": 15.1,
+    "text": "Can you tell me a, a bit more about that?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 15.84,
+    "end": 17.86,
+    "text": "That would save me ten minutes with five people.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.17,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 29.0,
+    "hedge_words": 1
+   },
+   {
+    "words_per_sec": 4.46,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 36.6,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "onboarding",
+   "sentiment": "positive",
+   "severity": 2,
+   "feature_request": true,
+   "quote": "I wish I could import my household from a previous app instead of typing everyone in again.",
+   "summary": "User appreciates allergy questions but wants to import household data from another app to save time.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip04",
+  "turns": [
+   {
+    "speaker": "S0",
+    "start": 0.26,
+    "end": 2.42,
+    "text": "What do you think about the subscription?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 3.2,
+    "end": 8.94,
+    "text": "12 euros a month is too much for something I use on Sundays. I would pay half or pay per season.",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 9.74,
+    "end": 10.6,
+    "text": "Interesting.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 11.12,
+    "end": 13.04,
+    "text": "Can you tell me a bit more about that?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 13.86,
+    "end": 16.34,
+    "text": "If it does not change I will cancel after the trial.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.66,
+    "pause_count": 1,
+    "mean_pause_s": 0.6,
+    "pitch_std_hz": 49.6,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 4.44,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 43.3,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "pricing",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": false,
+   "quote": "12 euros a month is too much for something I use on Sundays.",
+   "summary": "User finds €12/month too expensive for occasional use and would prefer half the price or seasonal payment.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip05",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.24,
+    "end": 2.36,
+    "text": "What do you think about the subscription?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 3.16,
+    "end": 8.5,
+    "text": "The price is fine for me. I would just like a family plan, since my partner uses it too, and we pay twice.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.31,
+    "pause_count": 2,
+    "mean_pause_s": 0.28,
+    "pitch_std_hz": 39.2,
+    "hedge_words": 1
+   }
+  ],
+  "signal": {
+   "theme": "pricing",
+   "sentiment": "neutral",
+   "severity": 3,
+   "feature_request": true,
+   "quote": "I would just like a family plan, since my partner uses it too, and we pay twice.",
+   "summary": "User finds current pricing acceptable but requests a family plan to avoid paying twice for shared usage.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip06",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.24,
+    "end": 2.4,
+    "text": "What do you think about the subscription?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 3.28,
+    "end": 7.98,
+    "text": "It paid for itself in the first month because we stopped throwing food away. Easy decision.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.4,
+    "pause_count": 1,
+    "mean_pause_s": 0.42,
+    "pitch_std_hz": 51.2,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "pricing",
+   "sentiment": "positive",
+   "severity": 1,
+   "feature_request": false,
+   "quote": "It paid for itself in the first month because we stopped throwing food away.",
+   "summary": "User finds the subscription cost justified by reducing food waste within a month.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip07",
+  "turns": [
+   {
+    "speaker": "S0",
+    "start": 0.28,
+    "end": 2.5,
+    "text": "Did anything feel slow or broken?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 3.28,
+    "end": 8.46,
+    "text": "The app freezes every time I open the weekly plan on my phone. I have had to force quit three times this week.",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 9.12,
+    "end": 10.02,
+    "text": "Interesting.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 10.54,
+    "end": 12.52,
+    "text": "Can you tell me a bit more about that?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 13.3,
+    "end": 15.16,
+    "text": "It is the main reason I am frustrated.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.44,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 34.0,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 4.3,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 30.8,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "performance",
+   "sentiment": "negative",
+   "severity": 5,
+   "feature_request": false,
+   "quote": "The app freezes every time I open the weekly plan on my phone. I have had to force quit three times this week.",
+   "summary": "App crashes repeatedly when opening weekly plan, causing frustration and forcing force quits.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip08",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.28,
+    "end": 2.42,
+    "text": "anything feel slow or broken?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 3.24,
+    "end": 5.24,
+    "text": "Loading is a bit slow on the first launch,",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 5.6,
+    "end": 7.08,
+    "text": "maybe two or three seconds,",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 7.44,
+    "end": 8.64,
+    "text": "but after that it is fine.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.5,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 39.0,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 3.38,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 47.7,
+    "hedge_words": 1
+   },
+   {
+    "words_per_sec": 5.0,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 31.7,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "performance",
+   "sentiment": "neutral",
+   "severity": 2,
+   "feature_request": false,
+   "quote": "Loading is a bit slow on the first launch",
+   "summary": "Initial app launch has slight delay (2-3 seconds), but performance improves afterward.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip09",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.28,
+    "end": 2.5,
+    "text": "anything feel slow or broken?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 3.26,
+    "end": 7.5,
+    "text": "it has been smooth. Switching between days is instant, which I did not expect.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.3,
+    "pause_count": 2,
+    "mean_pause_s": 0.32,
+    "pitch_std_hz": 42.0,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "performance",
+   "sentiment": "positive",
+   "severity": 1,
+   "feature_request": false,
+   "quote": "it has been smooth. Switching between days is instant, which I did not expect.",
+   "summary": "User praises the app's speed and responsiveness, particularly the instant day-switching.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip10",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.2,
+    "end": 2.14,
+    "text": "How do you find the recipes?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.94,
+    "end": 5.46,
+    "text": "I love them, they are realistic for a weeknight,",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 5.82,
+    "end": 8.4,
+    "text": "and the 30 minute filter is exactly what I need.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.57,
+    "pause_count": 1,
+    "mean_pause_s": 0.3,
+    "pitch_std_hz": 57.2,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 3.88,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 51.4,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "recipes_content",
+   "sentiment": "positive",
+   "severity": 1,
+   "feature_request": false,
+   "quote": "I love them, they are realistic for a weeknight, and the 30 minute filter is exactly what I need.",
+   "summary": "User praises recipe realism and the 30-minute filter feature for weeknight cooking.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip11",
+  "turns": [
+   {
+    "speaker": "S0",
+    "start": 0.22,
+    "end": 2.18,
+    "text": "How do you find the recipes?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 2.92,
+    "end": 9.08,
+    "text": "They are all very similar. Chicken, rice, vegetables again. I would like more vegetarian and more regional dishes.",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 9.76,
+    "end": 10.64,
+    "text": "Interesting.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 11.18,
+    "end": 13.16,
+    "text": "Can you tell me a bit more about that?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 13.92,
+    "end": 15.96,
+    "text": "Right now I get bored after two weeks.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 2.92,
+    "pause_count": 2,
+    "mean_pause_s": 0.55,
+    "pitch_std_hz": 39.1,
+    "hedge_words": 1
+   },
+   {
+    "words_per_sec": 3.92,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 22.7,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "recipes_content",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": true,
+   "quote": "They are all very similar. Chicken, rice, vegetables again. I would like more vegetarian and more regional dishes.",
+   "summary": "User finds recipes repetitive and boring after two weeks, requests more vegetarian and regional options.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip12",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.22,
+    "end": 2.18,
+    "text": "How do you find the recipes?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.92,
+    "end": 3.56,
+    "text": "Some are great,",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 3.9,
+    "end": 8.8,
+    "text": "but a few have quantities that look wrong, one asked for a kilo of butter for four people.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.69,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 30.6,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 3.67,
+    "pause_count": 1,
+    "mean_pause_s": 0.42,
+    "pitch_std_hz": 49.5,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "recipes_content",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": false,
+   "quote": "a few have quantities that look wrong, one asked for a kilo of butter for four people",
+   "summary": "User reports incorrect recipe quantities, specifically a recipe requiring excessive butter for four people.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip13",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.22,
+    "end": 2.14,
+    "text": "Tell me about the shopping list.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.88,
+    "end": 8.2,
+    "text": "That is my favorite part. It merges the ingredients across recipes, so I do not buy two jars of the same thing.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.14,
+    "pause_count": 1,
+    "mean_pause_s": 0.34,
+    "pitch_std_hz": 35.8,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "shopping_list",
+   "sentiment": "positive",
+   "severity": 1,
+   "feature_request": false,
+   "quote": "That is my favorite part. It merges the ingredients across recipes, so I do not buy two jars of the same thing.",
+   "summary": "User loves the shopping list feature for merging ingredients across recipes, preventing duplicate purchases.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip14",
+  "turns": [
+   {
+    "speaker": "S0",
+    "start": 0.22,
+    "end": 2.1,
+    "text": "Tell me about the shopping list.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 2.9,
+    "end": 8.66,
+    "text": "I cannot reorder the list by supermarket aisle, I walk back and forth in the shop and it drives me crazy.",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 9.5,
+    "end": 10.4,
+    "text": "Interesting.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 10.94,
+    "end": 12.92,
+    "text": "Can you tell me a bit more about that?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 13.74,
+    "end": 15.7,
+    "text": "Even a simple drag and drop would help.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.65,
+    "pause_count": 1,
+    "mean_pause_s": 0.46,
+    "pitch_std_hz": 47.6,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 4.08,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 47.0,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "shopping_list",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": true,
+   "quote": "I cannot reorder the list by supermarket aisle, I walk back and forth in the shop and it drives me crazy.",
+   "summary": "User struggles with unordered shopping list, causing inefficiency in-store; requests drag-and-drop reordering by aisle.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip15",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.24,
+    "end": 2.14,
+    "text": "Tell me about, about the shopping list.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.9,
+    "end": 6.72,
+    "text": "It works. I would like to share it with my flatmates so we can both take items off.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.71,
+    "pause_count": 1,
+    "mean_pause_s": 0.32,
+    "pitch_std_hz": 45.1,
+    "hedge_words": 1
+   }
+  ],
+  "signal": {
+   "theme": "shopping_list",
+   "sentiment": "positive",
+   "severity": 3,
+   "feature_request": true,
+   "quote": "I would like to share it with my flatmates so we can both take items off.",
+   "summary": "User likes the shopping list but wants shared editing functionality for flatmates.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip16",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.24,
+    "end": 1.8,
+    "text": "How about the reminders?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.6,
+    "end": 6.42,
+    "text": "There are too many notifications, I get one I get one at nine, one at noon,",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 6.76,
+    "end": 7.7,
+    "text": "and another at six,",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 8.0,
+    "end": 9.14,
+    "text": "and I turned them all off.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.19,
+    "pause_count": 2,
+    "mean_pause_s": 0.58,
+    "pitch_std_hz": 53.0,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 4.26,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 28.4,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 5.26,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 39.7,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "notifications",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": false,
+   "quote": "There are too many notifications, I get one at nine, one at noon, and another at six, and I turned them all off.",
+   "summary": "User finds the frequency of notifications overwhelming and disabled them entirely.",
+   "quote_grounded": false,
+   "needs_review": true
+  }
+ },
+ {
+  "clip": "clip17",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.24,
+    "end": 1.78,
+    "text": "How, about the reminders.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.52,
+    "end": 6.78,
+    "text": "The evening reminder to defrost things is clever. I would have forgotten the fish twice already.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.76,
+    "pause_count": 1,
+    "mean_pause_s": 0.32,
+    "pitch_std_hz": 39.1,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "notifications",
+   "sentiment": "positive",
+   "severity": 1,
+   "feature_request": false,
+   "quote": "The evening reminder to defrost things is clever.",
+   "summary": "User appreciates the evening reminder for defrosting fish, finding it helpful and preventing forgetfulness.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip18",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.24,
+    "end": 1.8,
+    "text": "How about the reminders?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.58,
+    "end": 7.22,
+    "text": "The timing is helpful, but I cannot choose which days. On Fridays we eat out,",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 7.58,
+    "end": 9.26,
+    "text": "so those reminders are useless.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.23,
+    "pause_count": 1,
+    "mean_pause_s": 0.7,
+    "pitch_std_hz": 51.6,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 2.98,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 42.2,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "notifications",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": true,
+   "quote": "On Fridays we eat out, so those reminders are useless.",
+   "summary": "User finds reminders helpful but cannot customize days, making Friday reminders irrelevant.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip19",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.24,
+    "end": 2.8,
+    "text": "Is there something you expected it to connect to?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 3.5,
+    "end": 9.08,
+    "text": "use a grocery delivery service, and I expected to send the list there directly. For now, I copy it by hand.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.76,
+    "pause_count": 2,
+    "mean_pause_s": 0.33,
+    "pitch_std_hz": 40.2,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "integrations",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": true,
+   "quote": "I expected to send the list there directly. For now, I copy it by hand.",
+   "summary": "User is frustrated by manual copying of grocery lists to delivery services, expecting direct integration.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip20",
+  "turns": [
+   {
+    "speaker": "S0",
+    "start": 0.22,
+    "end": 2.68,
+    "text": "Is there something you expected it to connect to?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 3.46,
+    "end": 7.58,
+    "text": "does not sink with my calendar at all. Meals disappear from my weak view ,'s",
+    "role": "user"
+   },
+   {
+    "speaker": "S1",
+    "start": 7.88,
+    "end": 9.38,
+    "text": "so I miss that I plan something.",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 10.16,
+    "end": 11.06,
+    "text": "Interesting.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 11.6,
+    "end": 13.64,
+    "text": "Can you tell me a bit more about that?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 14.46,
+    "end": 16.62,
+    "text": "I use my calendar as the source of truth.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.64,
+    "pause_count": 1,
+    "mean_pause_s": 0.48,
+    "pitch_std_hz": 49.6,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 4.67,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 34.7,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 4.17,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 43.1,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "integrations",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": true,
+   "quote": "does not sink with my calendar at all",
+   "summary": "User expects Tidepool to sync with their calendar but it fails, causing missed meal plans and frustration.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip21",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.22,
+    "end": 2.78,
+    "text": "Is there something you expected it to connect to?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 3.5,
+    "end": 8.42,
+    "text": "The smart speaker integration surprised me. I just asked what is for dinner while my hands are covered in flour.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.07,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 31.5,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "integrations",
+   "sentiment": "positive",
+   "severity": 2,
+   "feature_request": false,
+   "quote": "The smart speaker integration surprised me.",
+   "summary": "User positively surprised by smart speaker integration, finding it useful while cooking.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip22",
+  "turns": [
+   {
+    "speaker": "S0",
+    "start": 0.24,
+    "end": 1.88,
+    "text": "Was anything hard to use?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 2.78,
+    "end": 6.52,
+    "text": "The text is small and low contrast in the recipe steps. In the kitchen,",
+    "role": "user"
+   },
+   {
+    "speaker": "S1",
+    "start": 6.84,
+    "end": 8.74,
+    "text": "at arm's length, I cannot read it.",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 9.5,
+    "end": 10.4,
+    "text": "Interesting.",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 10.92,
+    "end": 12.88,
+    "text": "Can you tell me a bit more about that?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S1",
+    "start": 13.68,
+    "end": 15.82,
+    "text": "A bigger font option would fix most of it.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 3.74,
+    "pause_count": 1,
+    "mean_pause_s": 0.46,
+    "pitch_std_hz": 45.9,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 3.68,
+    "pause_count": 1,
+    "mean_pause_s": 0.52,
+    "pitch_std_hz": 54.0,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 4.21,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 58.5,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "accessibility",
+   "sentiment": "negative",
+   "severity": 4,
+   "feature_request": true,
+   "quote": "A bigger font option would fix most of it.",
+   "summary": "User struggles to read small, low-contrast recipe text in the kitchen, requesting a larger font option.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip23",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.24,
+    "end": 1.88,
+    "text": "Was anything hard to use?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.64,
+    "end": 7.6,
+    "text": "Voice reading of the steps is great for me, since I have poor eyesight, it reads clearly and waits for me.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.23,
+    "pause_count": 1,
+    "mean_pause_s": 0.26,
+    "pitch_std_hz": 37.3,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "accessibility",
+   "sentiment": "positive",
+   "severity": 1,
+   "feature_request": false,
+   "quote": "Voice reading of the steps is great for me, since I have poor eyesight, it reads clearly and waits for me.",
+   "summary": "User praises the app's voice reading feature for accessibility, finding it clear and responsive.",
+   "quote_grounded": true
+  }
+ },
+ {
+  "clip": "clip24",
+  "turns": [
+   {
+    "speaker": "S1",
+    "start": 0.24,
+    "end": 1.86,
+    "text": "Was anything hard to use?",
+    "role": "interviewer"
+   },
+   {
+    "speaker": "S0",
+    "start": 2.66,
+    "end": 3.38,
+    "text": "It is usable,",
+    "role": "user"
+   },
+   {
+    "speaker": "S0",
+    "start": 3.68,
+    "end": 8.14,
+    "text": "but I would love a hands -free mode where I can say next step without touching the screen.",
+    "role": "user"
+   }
+  ],
+  "prosody": [
+   {
+    "words_per_sec": 4.17,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 47.3,
+    "hedge_words": 0
+   },
+   {
+    "words_per_sec": 4.04,
+    "pause_count": 0,
+    "mean_pause_s": 0.0,
+    "pitch_std_hz": 41.4,
+    "hedge_words": 0
+   }
+  ],
+  "signal": {
+   "theme": "notifications",
+   "sentiment": "positive",
+   "severity": 3,
+   "feature_request": true,
+   "quote": "I would love a hands-free mode where I can say next step without touching the screen.",
+   "summary": "User wants voice-controlled hands-free mode for navigation, finding it usable but requests new feature.",
+   "quote_grounded": true
+  }
+ }
+]
