@@ -45,20 +45,24 @@ Regenerate the clips: download three Piper voices (en_US lessac, ryan, amy, medi
 
 ## Results so far (synthetic data, 24 clips)
 
-Rule-based baseline (no API), whisper `base.en`, CPU only. Whisper decoding on CPU is not bit-for-bit repeatable, so this is the mean of 3 runs (`scripts/run_eval.sh rules 3`, min-max in brackets):
+Whisper `base.en`, CPU only. Baseline: `scripts/run_eval.sh rules 3`.
 
-| metric | value |
-|---|---|
-| theme accuracy | 75% (71-79) |
-| sentiment accuracy | 79% (75-83) |
-| feature-request accuracy | 85% (83-88) |
-| severity, mean absolute error | 0.35 (0.29-0.38) |
-| quotes grounded in the transcript | 97% (96-100) |
-| clips with no valid signal (schema/empty quote) | 0.7 of 24 on average |
-| word error rate (clean TTS audio) | 5.8% (4.3-7.1) |
-| diarization error (frame-based, 2 speakers) | 11.5% |
+| metric | rules baseline (mean of 3 runs, min-max) | Mistral Small (single run) |
+|---|---|---|
+| theme accuracy | 75% (71-79) | 95.8% |
+| sentiment accuracy | 79% (75-83) | 75.0% |
+| feature-request accuracy | 85% (83-88) | 100% |
+| severity, mean absolute error | 0.35 (0.29-0.38) | 0.58 |
+| quotes grounded in the transcript | 97% (96-100) | 95.8% |
+| clips flagged needs_review | 0 | 1 |
+| clips with no valid signal | 0.7 of 24 on average | 0 |
+| word error rate (clean TTS audio) | 5.8% (4.3-7.1) | 2.9% |
+| diarization error (frame-based, 2 speakers) | 11.5% | 11.4% |
 
-LLM results: to be added after a run with a model provider (see "Run it"). Numbers in this table come only from the commands above.
+The Mistral column is one run of `--provider mistral --model mistral-small-latest`. Whisper decoding on CPU is not bit-for-bit repeatable, so the transcript-dependent figures (WER, grounding) move a little between runs, and one run is not enough to claim a stable difference. Word error rate and diarization do not depend on the LLM, the gap in WER between columns is run-to-run variation. Reading the table: the LLM clearly beats keyword rules on theme and feature requests, does not beat them on sentiment, and is worse on severity calibration (the 1-5 scale is subjective and labelled by one person).
+
+Numbers in this table come only from the commands above.
+
 
 ## Limits, said plainly
 
