@@ -1,8 +1,12 @@
-# sonar-voice-feedback
+# voice-of-customer-pipeline
 
 **Turn a spoken customer interview into a signal a team can trust.**
 
 audio -> transcript with speaker turns -> prosody hints -> JSON signal (theme, sentiment, severity, feature request, supporting quote) -> digest and ticket payloads
+
+**This is a demo, not a product.**
+
+**Skills demonstrated:** open models run locally (faster-whisper, Piper TTS), Mistral and OpenAI adapters behind one interface, JSON-schema guardrails, an evaluation harness, Linear ticket payloads.
 
 Built by a Customer Success manager who wanted to know where customers hesitate, not only what they rate.
 
