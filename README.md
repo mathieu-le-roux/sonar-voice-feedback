@@ -27,6 +27,10 @@ Survey scores and dashboards say what customers rated. A short voice conversatio
 
 ## Architecture
 
+![Pipeline: audio, transcript, speaker turns, prosody hints, extraction, guardrails, outputs](docs/pipeline.png)
+
+The same flow as text:
+
 ```
 clip.wav
   |-- faster-whisper (local)            -> words with timestamps
