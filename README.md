@@ -6,6 +6,8 @@ audio -> transcript with speaker turns -> prosody hints -> JSON signal (theme, s
 
 **This is a demo, not a product.**
 
+> **Fictional scenario.** The app ("Tidepool"), the customers and the 24 interviews are invented to test the pipeline. None of it comes from my employer or my work.
+
 **Skills demonstrated:** open models run locally (faster-whisper, Piper TTS), Mistral and OpenAI adapters behind one interface, JSON-schema guardrails, an evaluation harness, Linear ticket payloads.
 
 Built by a Customer Success manager who wanted to know where customers hesitate, not only what they rate.
