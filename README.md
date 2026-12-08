@@ -1,12 +1,19 @@
 # sonar-voice-feedback
 
-> DRAFT, to be rewritten by the repo owner. Private until reviewed.
+**Turn a spoken customer interview into a signal a team can trust.**
 
-A small, provider-neutral pipeline that turns a spoken customer interview into a structured product signal:
+audio -> transcript with speaker turns -> prosody hints -> JSON signal (theme, sentiment, severity, feature request, supporting quote) -> digest and ticket payloads
 
-audio -> transcript with speaker turns -> prosody hints -> JSON signal (theme, sentiment, severity, feature request, supporting quote) -> digest and ticket payloads.
+Built by a Customer Success manager who wanted to know where customers hesitate, not only what they rate.
 
-**All data is synthetic.** The product ("Tidepool", a meal-planning app) and the 24 interviews are fictional, written for this repo and voiced with an open-source local TTS (Piper). No real customer, employer or person appears here.
+| | Rules baseline (mean of 3 runs) | Mistral Small (1 run) |
+|---|---|---|
+| Theme accuracy | 75% | 95.8% |
+| Feature-request accuracy | 85% | 100% |
+| Quotes grounded in the transcript | 97% | 95.8% |
+
+Full table, method and limits below. All data is synthetic.
+
 
 ## Why
 
